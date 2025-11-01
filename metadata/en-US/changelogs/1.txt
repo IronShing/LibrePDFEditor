@@ -1,0 +1,13 @@
+Initial release of LibrePDF Editor
+
+Features:
+- PDF viewing with zoom and scroll
+- Annotation tools (highlight, underline, strikethrough, draw)
+- Text and image insertion
+- Page management (add, delete, rotate, reorder)
+- PDF merging and splitting
+- Form filling support
+- Full-text search
+- Bookmark navigation
+- Export functionality
+- No ads, no tracking, fully open source

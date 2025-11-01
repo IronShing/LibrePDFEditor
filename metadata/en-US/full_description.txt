@@ -1,0 +1,45 @@
+LibrePDF Editor is a powerful, free, and open-source PDF editor for Android that puts you in full control of your PDF documents.
+
+<b>KEY FEATURES:</b>
+
+📄 <b>PDF Viewing</b>
+• Smooth scrolling and zooming
+• Night mode support
+• Page thumbnails
+• Bookmark navigation
+
+✏️ <b>Annotation Tools</b>
+• Highlight text in multiple colors
+• Underline and strikethrough
+• Freehand drawing
+• Add text annotations
+• Insert images
+• Digital signatures
+
+📑 <b>Page Management</b>
+• Add, delete, and reorder pages
+• Rotate pages
+• Split PDFs into multiple documents
+• Merge multiple PDFs
+• Extract specific pages
+
+🔍 <b>Advanced Features</b>
+• Full-text search within documents
+• Form filling support
+• Export to various formats
+• Compress PDFs
+• No watermarks or limitations
+
+🔒 <b>Privacy-Focused</b>
+• No tracking or analytics
+• No ads
+• No internet permission required for core features
+• All processing done locally on your device
+
+💯 <b>100% Free and Open Source</b>
+• Licensed under GPL-3.0
+• Community-driven development
+• No premium features or in-app purchases
+• Source code available on GitHub
+
+LibrePDF Editor is designed for F-Droid and respects your freedom and privacy. Whether you're a student, professional, or casual user, LibrePDF Editor provides all the tools you need to work with PDF documents on your Android device.
