@@ -40,15 +40,14 @@ fun PdfViewer(
                                 .defaultPage(0)
                                 .enableAnnotationRendering(true)
                                 .scrollHandle(DefaultScrollHandle(ctx))
-                                .spacing(10)
-                                .onPageChange { page, pageCount ->
+                                .onPageChange { page: Int, pageCount: Int ->
                                     viewModel.currentPage.value = page
                                     viewModel.totalPages.value = pageCount
                                 }
-                                .onLoad { pageCount ->
+                                .onLoad { pageCount: Int ->
                                     viewModel.totalPages.value = pageCount
                                 }
-                                .onError { throwable ->
+                                .onError { throwable: Throwable ->
                                     throwable.printStackTrace()
                                 }
                                 .load()
